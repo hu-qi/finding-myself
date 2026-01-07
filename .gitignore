@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+finding_myself_network/.env
+.env.*
+
+# OpenAgents / Project Logs
+*.log
+finding_myself_network/*.log
+finding_myself_network/logs/
+
+# Databases and storage
+*.db
+finding_myself_network/network.db
+finding_myself_network/vault_storage.json
+finding_myself_network/community_files/
+finding_myself_network/events/
+finding_myself_network/mods/openagents.mods.workspace.messaging/
+finding_myself_network/config/
+
+# OS files
+.DS_Store
